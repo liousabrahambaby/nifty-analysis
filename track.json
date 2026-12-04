@@ -1597,7 +1597,7 @@
     "S2": 25310.5
    },
    "vix": 15.31,
-   "pcr": null,
+   "pcr": 0.9,
    "backfilled": false,
    "outcome": null
   }
