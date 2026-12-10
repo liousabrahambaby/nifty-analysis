@@ -1647,6 +1647,30 @@
    "vix": 14.96,
    "pcr": 0.88,
    "backfilled": false,
+   "outcome": {
+    "next_date": "2026-12-08",
+    "next_close": 25935.35,
+    "move": 14.15,
+    "result": "Target hit",
+    "points": 81.4,
+    "direction_ok": true
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "bias": "NONE",
+   "score": 1.5,
+   "close": 25935.35,
+   "levels": {
+    "R2": 26251.9,
+    "R1": 26093.6,
+    "Pivot": 25983.8,
+    "S1": 25825.5,
+    "S2": 25715.7
+   },
+   "vix": 14.43,
+   "pcr": 0.9,
+   "backfilled": false,
    "outcome": null
   }
  ]
