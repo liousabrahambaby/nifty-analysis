@@ -1720,6 +1720,23 @@
    "pcr": 0.88,
    "backfilled": false,
    "outcome": null
+  },
+  {
+   "date": "2026-12-16",
+   "bias": "NONE",
+   "score": 0.5,
+   "close": 25782.5,
+   "levels": {
+    "R2": 25970.7,
+    "R1": 25876.6,
+    "Pivot": 25786.3,
+    "S1": 25692.2,
+    "S2": 25602.0
+   },
+   "vix": 14.65,
+   "pcr": 0.73,
+   "backfilled": false,
+   "outcome": null
   }
  ]
 }
