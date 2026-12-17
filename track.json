@@ -1719,7 +1719,14 @@
    "vix": 14.25,
    "pcr": 0.6,
    "backfilled": false,
-   "outcome": null
+   "outcome": {
+    "next_date": "2026-12-16",
+    "next_close": 25666.7,
+    "move": -233.9,
+    "result": "Broke below S1",
+    "points": null,
+    "direction_ok": false
+   }
   },
   {
    "date": "2026-12-16",
@@ -1735,6 +1742,30 @@
    },
    "vix": 14.65,
    "pcr": 0.73,
+   "backfilled": false,
+   "outcome": {
+    "next_date": "2026-12-17",
+    "next_close": 25660.25,
+    "move": -122.25,
+    "result": "Broke below S1",
+    "points": null,
+    "direction_ok": false
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "bias": "NONE",
+   "score": 0.0,
+   "close": 25660.25,
+   "levels": {
+    "R2": 25822.4,
+    "R1": 25741.3,
+    "Pivot": 25598.6,
+    "S1": 25517.6,
+    "S2": 25374.9
+   },
+   "vix": 14.16,
+   "pcr": 0.68,
    "backfilled": false,
    "outcome": null
   }
